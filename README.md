@@ -41,6 +41,7 @@ records 64 accepted test groups across six components, including this SDK, on
 four operating-system and architecture targets. Those results apply to the
 original frozen candidate and its assigned scenarios, not to later changes on
 this branch. They do not establish production readiness.
+For changes after the frozen campaign, see the [September–November engineering report](https://github.com/RobLe3/iicp-qualification/blob/main/reports/QUALITY-PROGRESS-2026-09-TO-2026-11.md).
 
 Development source declares CPython 3.11–3.14. The [support check](https://github.com/RobLe3/iicp-client-python/pull/148) compares project and lockfile interpreter declarations and checks the running interpreter. Earlier work [bound packaged tests to immutable artifacts](https://github.com/RobLe3/iicp-client-python/pull/140), [corrected Windows trust-store permissions](https://github.com/RobLe3/iicp-client-python/pull/137) and [bounded HTTP task request and response bodies](https://github.com/RobLe3/iicp-client-python/pull/130). These checks address different failure modes; declaration agreement alone is not proof that every environment ran.
 
