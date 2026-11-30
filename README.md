@@ -28,7 +28,21 @@ and [adjacent-protocol comparison](https://github.com/RobLe3/IICP/blob/main/stan
 pip install --upgrade iicp-client==0.7.109
 ```
 
-Requires **Python ≥ 3.11** and [`httpx`](https://www.python-httpx.org/).
+The [published 0.7.109 package](https://pypi.org/project/iicp-client/0.7.109/) requires **Python ≥ 3.11** and [`httpx`](https://www.python-httpx.org/).
+
+## Which version was tested?
+
+As of 30 November 2026, PyPI lists `0.7.109` as the latest release. The SDK on
+this development branch reports `0.7.110`; that version number is not a release
+announcement.
+
+The [integration qualification summary](https://github.com/RobLe3/iicp-qualification/blob/2741222c39e9b6574ac758287a52e662f47819d5/reports/FINAL-QUALIFICATION-SUMMARY.md)
+records 64 accepted test groups across six components, including this SDK, on
+four operating-system and architecture targets. Those results apply to the
+original frozen candidate and its assigned scenarios, not to later changes on
+this branch. They do not establish production readiness.
+
+Development source declares CPython 3.11–3.14. The [support check](https://github.com/RobLe3/iicp-client-python/pull/148) compares project and lockfile interpreter declarations and checks the running interpreter. Earlier work [bound packaged tests to immutable artifacts](https://github.com/RobLe3/iicp-client-python/pull/140), [corrected Windows trust-store permissions](https://github.com/RobLe3/iicp-client-python/pull/137) and [bounded HTTP task request and response bodies](https://github.com/RobLe3/iicp-client-python/pull/130). These checks address different failure modes; declaration agreement alone is not proof that every environment ran.
 
 ## One-line test
 
